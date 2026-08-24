@@ -1,0 +1,21 @@
+body {
+    background-color: lightgray;
+    font-family: Arial;
+padding: 20px;    
+}
+h1 {
+    color: #4A6FA5;
+}
+#main-title {
+    text-align: center;
+}
+.nav-link {
+    color: #4A6FA5;
+    margin-right: 10px;   
+}
+p {
+    color: #333333;
+}
+img {
+    border-radius: 8px;
+}
